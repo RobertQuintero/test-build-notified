@@ -1,0 +1,87 @@
+:root {
+  --background: #fff;
+  --foreground: #171717;
+  --blue: #0875a5;
+  --text-muted: #737373;
+  --border: #e2e8f0;
+  --content-width: 1280px;
+}
+
+@font-face {
+  font-family: Montserrat;
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("../assets/fonts/montserrat-latin.woff2") format("woff2");
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Montserrat, Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.page-width {
+  width: min(var(--content-width), calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.narrow-width {
+  width: min(var(--content-width), 100%);
+  margin-inline: auto;
+}
+
+.section-pad {
+  padding: 24px;
+}
+
+.section-pad > .page-width {
+  width: min(var(--content-width), 100%);
+}
+
+:focus-visible {
+  outline: 2px solid #1688b7;
+  outline-offset: 3px;
+}
+
+@media (min-width: 768px) {
+  .section-pad {
+    padding: 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

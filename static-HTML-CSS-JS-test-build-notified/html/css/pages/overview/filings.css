@@ -1,0 +1,100 @@
+.filings {
+  background: linear-gradient(to right in oklab, #075985, #0c4a6e, #082f49);
+  color: #fff;
+}
+
+.filings h2 {
+  margin: 0 0 48px;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.filings table {
+  width: 100%;
+  min-width: 900px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  text-align: left;
+}
+
+.date-column {
+  width: 19%;
+}
+
+.form-column {
+  width: 17%;
+}
+
+.description-column {
+  width: 45%;
+}
+
+.view-column {
+  width: 19%;
+}
+
+.filings th {
+  padding: 0 8px 20px;
+  border-bottom: 1px solid rgb(255 255 255 / 70%);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.filings td {
+  padding: 16px 8px;
+  border-bottom: 1px solid rgb(255 255 255 / 22%);
+  font-size: 16px;
+  line-height: 30px;
+  vertical-align: middle;
+}
+
+.filings td:first-child,
+.form-name {
+  white-space: nowrap;
+}
+
+.form-name {
+  font-weight: 600;
+}
+
+.format-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 4px;
+}
+
+.format-links a {
+  display: inline-flex;
+  height: 28px;
+  align-items: center;
+  justify-content: center;
+  padding: 3px 6px;
+  border: 1px solid #fff;
+  font-size: 12px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.format-links a:hover {
+  background: #fff;
+  color: #0f172a;
+}
+
+.filings .view-all {
+  margin-top: 56px;
+}
+
+@media (min-width: 768px) {
+  .filings h2 {
+    font-size: 36px;
+    line-height: 40px;
+  }
+}

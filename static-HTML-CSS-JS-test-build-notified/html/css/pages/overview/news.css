@@ -1,0 +1,100 @@
+.news {
+  background: linear-gradient(to right in oklab, #075985, #0c4a6e, #082f49);
+  color: #fff;
+}
+
+.news > .page-width {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.news h2 {
+  margin: 0 0 24px;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.news-list {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.news-list li {
+  margin-bottom: 8px;
+  padding: 0 0 14px;
+  border-bottom: 1px solid #fff;
+}
+
+.news-list time {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.news-list p {
+  margin: 0;
+  padding-block: 4px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.news-list a {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  text-decoration: none;
+  transition: opacity 150ms ease;
+}
+
+.news-list a:hover,
+.view-all:hover {
+  opacity: 0.7;
+}
+
+.view-all {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  margin: 12px auto 0;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: opacity 150ms ease;
+}
+
+.view-all svg {
+  width: 18px;
+  height: 18px;
+  margin-top: 1px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.5;
+}
+
+@media (min-width: 768px) {
+  .news h2 {
+    font-size: 36px;
+    line-height: 40px;
+  }
+
+  .news-list {
+    flex-direction: row;
+  }
+}
